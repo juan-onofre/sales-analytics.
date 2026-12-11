@@ -1,0 +1,14 @@
+# Entornos virtuales
+.venv/
+.venv-1/
+venv/
+env/
+
+# Archivos de caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter / VS Code
+.ipynb_checkpoints/
+.vscode/

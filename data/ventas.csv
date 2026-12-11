@@ -1,0 +1,13 @@
+fecha,pedido_id,producto,categoria,cantidad,precio_unitario,costo_unitario,ciudad
+2026-01-05,1001,Laptop,Computadores,2,2500000,1900000,Bogota
+2026-01-07,1002,Mouse,Accesorios,5,45000,20000,Medellin
+2026-01-10,1003,Celular,Telefonia,3,1200000,850000,Cali
+2026-01-12,1004,Audifonos,Accesorios,4,150000,80000,Bogota
+2026-01-15,1005,Laptop,Computadores,1,2500000,1900000,Cali
+2026-02-02,1006,Celular,Telefonia,2,1200000,850000,Medellin
+2026-02-08,1007,Teclado,Accesorios,6,90000,45000,Bogota
+2026-02-14,1008,Monitor,Computadores,2,800000,550000,Cali
+2026-02-18,1009,Mouse,Accesorios,8,45000,20000,Medellin
+2026-03-03,1010,Laptop,Computadores,3,2500000,1900000,Bogota
+2026-03-11,1011,Celular,Telefonia,4,1200000,850000,Cali
+2026-03-19,1012,Audifonos,Accesorios,7,150000,80000,Medellin
